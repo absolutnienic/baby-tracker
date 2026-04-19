@@ -1,0 +1,41 @@
+{
+  "name": "Baby Tracker",
+  "short_name": "Baby Tracker",
+  "description": "Track feedings, diapers, pumpings and weight for your newborn.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f0f1a",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle"],
+  "shortcuts": [
+    {
+      "name": "Log Feeding",
+      "short_name": "Feeding",
+      "description": "Add a feeding entry",
+      "url": "./?action=feeding",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Log Diaper",
+      "short_name": "Diaper",
+      "description": "Add a diaper change entry",
+      "url": "./?action=diaper",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
